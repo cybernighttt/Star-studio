@@ -175,8 +175,8 @@ function Footer() {
             data-scroll-direction="horizontal"
           >
             Made with &hearts; by{" "}
-            <a href="https://github.com/ErnelleAlba" target={"_blank"}>
-              Ernelle Alba
+            <a href="https://github.com/cybernighttt" target={"_blank"}>
+              Cybernight
             </a>
           </span>
         </Bottom>
